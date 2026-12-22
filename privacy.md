@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Piano Trainer — Privacy Policy
 
-*Last updated: 27 November 2026*
+*Last updated: December 22, 2026*
 
 Piano Trainer is made by Matthew Hsu ("we"). This policy explains what the
 app does with your information. In short: **we collect nothing.**
@@ -13,9 +13,11 @@ app does with your information. In short: **we collect nothing.**
 ## What the app stores
 
 The app keeps your **settings**, **practice history** (which notes you
-were shown, whether you answered correctly, and how long you took) and
-**per-note and per-chord statistics** in a database **on your device only**. This data
-is never sent to us or to anyone else. Deleting the app deletes it.
+were shown, whether you answered correctly, and how long you took),
+**per-note and per-chord statistics** and, if you add players, the
+**player names** you enter, in a database **on your device only**. This
+data is never sent to us or to anyone else. Removing a player deletes
+their name and history; deleting the app deletes everything.
 
 ## What we collect
 
